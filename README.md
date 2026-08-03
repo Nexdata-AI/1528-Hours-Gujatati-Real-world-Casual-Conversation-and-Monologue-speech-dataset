@@ -1,4 +1,4 @@
-# 1528-Hours-Gujatati-Real-world-Casual-Conversation-and-Monologue-speech-dataset
+# 1528-Hours-Gujarati-Real-world-Casual-Conversation-and-Monologue-speech-dataset
 
 ## Description
 This dataset contains 1,528 hours of Gujarati speech, covers self-media, conversation, live, variety show and other generic domains, mirrors real-world interactions. Transcribed with text content, speaker's ID, gender, and other attributes. Our dataset was collected from extensive and diversify speakers, geographicly speaking, enhancing model performance in real and complex tasks. 
